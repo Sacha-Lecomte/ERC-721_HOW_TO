@@ -1,5 +1,6 @@
 {
   "name": "My NFT #1",
   "description": "My first NFT",
-  "image": "https://gateway.pinata.cloud/ipfs/bafybeieirouhm3umkrd7ueslhdltqons67gcxtfs6szsaekizvkowafdby"
+  "image": "ipfs://bafybeieirouhm3umkrd7ueslhdltqons67gcxtfs6szsaekizvkowafdby"
+  "studentMatricola": "MATRICOLA" // TODO : Change it!
 }
