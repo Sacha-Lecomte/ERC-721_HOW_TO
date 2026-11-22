@@ -47,6 +47,9 @@ git clone git@github.com:Sacha-Lecomte/ERC-721_HOW_TO.git
 
 After the repository is downloaded, locate the `ERC-721.sol` file and move it into your Foundry project’s `src/` directory.
 
+Install the openzepplin dependencie to follow the ERC-721 standard :
+forge install openzeppelin/openzeppelin-contracts@v5.7.0 --no-commit
+
 This file contains a ready-to-use ERC-721 NFT template that you will customize.
 Placing it inside `src/` ensures that Foundry can compile it correctly when you run build or deployment commands.
 
