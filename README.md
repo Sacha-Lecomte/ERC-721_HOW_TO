@@ -47,9 +47,6 @@ git clone git@github.com:Sacha-Lecomte/ERC-721_HOW_TO.git
 
 After the repository is downloaded, locate the `ERC-721.sol` file and move it into your Foundry project’s `src/` directory.
 
-Install the openzepplin dependencie to follow the ERC-721 standard :
-forge install openzeppelin/openzeppelin-contracts@v5.7.0 --no-commit
-
 This file contains a ready-to-use ERC-721 NFT template that you will customize.
 Placing it inside `src/` ensures that Foundry can compile it correctly when you run build or deployment commands.
 
@@ -96,11 +93,11 @@ https://support.metamask.io/it/configure/networks/how-to-view-testnets-in-metama
 ### Obtain Sepolia Test ETH
 Sepolia ETH is required to pay for gas fees during deployment.  
 You can request test ETH from faucets such as:
-
+- https://cloud.google.com/application/web3/faucet/ethereum/sepolia
 - https://sepolia-faucet.pk910.de/  
 - or any other trusted Sepolia faucet
 
-Typically, receiving a small amount (0.1–0.5 Sepolia ETH) is enough for multiple deployments.
+Typically, receiving a small amount (0.05 Sepolia ETH) is enough for this task.
 
 ### Retrieve Your Private Key
 You will need your private key so that `forge` can sign the deployment transaction:  
