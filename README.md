@@ -48,7 +48,9 @@ git clone git@github.com:Sacha-Lecomte/ERC-721_HOW_TO.git
 After the repository is downloaded, locate the `ERC-721.sol` file and move it into your Foundry project’s `src/` directory.
 
 Install the openzepplin dependencie to follow the ERC-721 standard :
+```
 forge install openzeppelin/openzeppelin-contracts@v5.7.0 --no-commit
+```
 
 This file contains a ready-to-use ERC-721 NFT template that you will customize.
 Placing it inside `src/` ensures that Foundry can compile it correctly when you run build or deployment commands.
@@ -61,7 +63,7 @@ You will need to update:
 
 - The name of the contract (currently "MyFirstNFTContract")
 - The name of the collection of your NFT (currently "CollectionName")
-- The symbol of your NFT (currently "SYM)
+- The symbol of your NFT (currently "SYM")
 
 ---
 
@@ -214,4 +216,4 @@ The picture cannot be load because Metamask use OpenSea *(an NFT marketplace)* t
 <img width="1512" height="677" alt="image" src="https://github.com/user-attachments/assets/518068e2-de16-4ec0-9da4-2372443e0165" />
 <br/><br/>
 
-Bravo!
+Bravo you have just finished this task!
