@@ -3,7 +3,7 @@ pragma solidity ^0.8.38;
 import "@openzeppelin/contracts/token/ERC721/ERC721.sol";
 import "@openzeppelin/contracts/access/Ownable.sol";
 
-contract MyFirstNFTContract is ERC721, Ownable {
+contract MyFirstNFTContract is ERC721, Ownable { // TODO : If you want, change the name of the smartcontract
     uint256 private s_tokenCounter;
     mapping(uint256 => string) private s_tokenIdToUri;
 
@@ -11,7 +11,7 @@ contract MyFirstNFTContract is ERC721, Ownable {
         s_tokenCounter = 1;
     }
 
-    function mintNft(string memory tokenUri) public onlyOwner {   // TODO : If you want, change the name of the smartcontract
+    function mintNft(string memory tokenUri) public onlyOwner {
         s_tokenIdToUri[s_tokenCounter] = tokenUri;
         _safeMint(msg.sender, s_tokenCounter);
         s_tokenCounter++;
