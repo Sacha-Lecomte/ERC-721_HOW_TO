@@ -1,4 +1,4 @@
-# ERC-721-HOW-TO
+# ERC-721 NFT Deployment Guide
 In the context of the Blockchain and Distributed Technologies at the university of La Sapienza Roma, here is a tutorial to complete the task n°5 : coding and publishing your own ERC-721 NFT on the Sepolia Testnet.    
 This guide have been written with the help of the github repository of the previous task (https://github.com/Ansijax/ERC-20_HOW_TO) and the scripts of the PreciousEzeigbo (https://github.com/PreciousEzeigbo/NFT-project)
 
