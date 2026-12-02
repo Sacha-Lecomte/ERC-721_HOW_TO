@@ -42,7 +42,7 @@ This command generates a clean folder structure containing:
 Clone the repository containing the example ERC-721 implementation:
 
 ```
-git clone git@github.com:Sacha-Lecomte/ERC-721_HOW_TO.git
+git clone https://github.com/Sacha-Lecomte/ERC-721_HOW_TO
 ```
 
 After the repository is downloaded, locate the `ERC-721.sol` file and move it into your Foundry project’s `src/` directory.
